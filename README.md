@@ -35,7 +35,7 @@ task-manager/
 
 ## Live Demo
 
-https://your-username.github.io/task-manager/
+https://harisankarpadhi.github.io/task-manager/
 
 ## Author
 
