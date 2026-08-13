@@ -38,8 +38,7 @@ task-manager/
 https://harisankarpadhi.github.io/task-manager/
 
 ## Screenshot
-
-![Task Manager Screenshot]("C:\Users\HSP72\OneDrive\Pictures\Screenshots\Screenshot 2026-08-13 184035.png")
+[Task Manager Screenshot](screenshot.png)
 
 ## Author
 
