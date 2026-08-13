@@ -33,6 +33,10 @@ task-manager/
 3. Double-click `index.html`.
 4. The application will open in your browser.
 
+## Live Demo
+
+https://your-username.github.io/task-manager/
+
 ## Author
 
 **Harisankar Padhi**
