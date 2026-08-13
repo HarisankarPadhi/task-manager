@@ -38,7 +38,7 @@ task-manager/
 https://harisankarpadhi.github.io/task-manager/
 
 ## Screenshot
-[Task Manager Screenshot](screenshot.png)
+[Task Manager Screenshot](Screenshot.png)
 
 ## Author
 
